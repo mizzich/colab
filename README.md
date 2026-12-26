@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 colaboration
 
 textext
